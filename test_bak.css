@@ -1,0 +1,286 @@
+:root {
+  --point-color: #4cad5a;
+  --point-color2: #e0f3e7;
+}
+
+/* 기본 설정 */
+
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  padding: 10px 0;
+}
+
+/* 서브메뉴 영역 */
+.submenu-wrap {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  background: #fff;
+  /* max-height: 0; */
+  transition: max-height 0.4s ease;
+}
+
+.submenu-inner {
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0px;
+}
+.sub2menu-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 50px;
+}
+.submenu-column {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: center;
+  padding: 10px 10px 10px 10px;
+  flex: 1;
+  border: 1px solid var(--point-color);
+  background: #fff;
+  border-radius: 20px;
+}
+.sub2menu-column {
+  display: flex;
+}
+.menu-area01 {
+  flex: 1;
+}
+.menu-area02 {
+  flex: 0.3;
+}
+.menu-area03 {
+  flex: 0.1;
+}
+.submenu-column h4 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  font-weight: bold;
+
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #000;
+}
+
+.submenu-column ul {
+  list-style: none;
+}
+
+.submenu-column li {
+  margin-bottom: 6px;
+}
+
+.submenu-column a {
+  display: block;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* 메뉴 hover 시 서브메뉴 열림 */
+header:hover .submenu-wrap {
+  max-height: 900px; /* 서브메뉴 높이 */
+}
+
+/* 테스트용 본문 */
+main {
+  /* margin-top: 120px; */
+  /* padding: 100px 20px; */
+}
+
+.sub-menu--block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.sub-menu--block .sub-menu--area {
+  position: relative;
+  display: flex;
+  flex: 1;
+}
+.sub-menu-tit--block {
+  display: flex;
+  width: 100%;
+  padding: 0.4vw;
+  font-size: 1rem;
+  font-weight: bold;
+
+  border-radius: 20px;
+  color: #000;
+  background: var(--point-color2);
+}
+
+.sub2-menu {
+}
+
+.sub2menu-list {
+  position: absolute;
+  top: 130%;
+  left: 50%;
+  width: 100%;
+  padding: 30px 0.5vw;
+  height: 15rem;
+  font-size: 16px;
+  transform: translateX(-50%);
+  border-right: 1px solid #fff;
+}
+.sub2menu-list.bd-deco {
+  border-right: 1px solid #ccc;
+  border-left: 1px solid #ccc;
+}
+.sub2menu-list.v2 {
+  top: 85px;
+}
+.sub2menu-item > a {
+  font-weight: bold;
+  color: #444;
+}
+.sub2menu-item span {
+  margin-left: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ✅ 하단 submenu-row 추가 */
+.submenu-row {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 100%;
+  margin-top: 300px;
+  padding: 30px 1vw;
+  background: #fff;
+}
+
+/* submenu-row 안의 요소가 링크일 경우 */
+.submenu-row a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+.sub2menu-row--list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.submenu-row .menu-area {
+  display: flex;
+}
+
+.deco--block {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  bottom: -17rem;
+  right: 10px;
+  width: 82%;
+  height: 4rem;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  background: var(--point-color);
+}
+
+.deco--block .submenu--logo {
+}
+
+/* common */
+.d-none {
+  display: none !important;
+}
+.block {
+  display: inline-block;
+  width: 100%;
+  height: 500px;
+}
+
+.point-color2 {
+  /* background: #E6F5EC; */
+  background: linear-gradient(135deg, #f2f8fd, #e6f5ec);
+}
+.width-auto {
+  width: 1rem !important;
+  min-width: 11rem;
+}
+.mr-20 {
+  margin-left: 0;
+  margin-right: 2vw !important;
+  padding: 10px;
+}
+
+.po-a {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@media screen and (max-width: 1320px) {
+  .submenu-column a {
+    font-size: 0.9rem;
+  }
+  .sub2menu-list {
+    /* top: 166%; */
+  }
+
+  .sub2menu-item > a {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    color: #444;
+  }
+}
